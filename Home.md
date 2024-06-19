@@ -5,7 +5,7 @@ through configuring the development environment, contribution guidelines, and th
 
 ## Table of Contents
 
-- [Getting Started](./Getting Started.md)
+- [Getting Started](https://github.com/jaredliw/tia/wiki/Getting-Started)
 
 ## Need help?
 
