@@ -1,1 +1,15 @@
-Welcome to the tia wiki!
+Welcome! This repository is the codebase of TIA's official website, <https://tutors-in-action.org>.
+
+## Getting Started
+
+This wiki will provide you with information on how to set up and contribute to this repository. You will be guided 
+through configuring the development environment, contribution guidelines, and the maintenance of the website.
+
+## Table of Contents
+
+
+
+## Need help?
+
+If you have any questions or encounter issues, feel free to reach out to the TIA tech committee. Additionally, you can
+[@jaredliw](https://github.com/jaredliw) on GitHub for assistance.
