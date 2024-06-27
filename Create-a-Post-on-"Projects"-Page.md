@@ -53,19 +53,19 @@ Create a dedicated subfolder in `static/` folder to store the images for each po
 Then, refer to the image in the markdown file by writing:
 
 ```md
-![Image caption goes here.]({{ rel "folder-name/image-name.jpg" }})
+![Image caption goes here.]({{ absURL "folder-name/image-name.jpg" }})
 ```
 
 Incorrect examples:
 - `![]("https://tutors-in-action.org/folder-name/image-name.jpg")` ❌
 - `![]("folder-name/image-name.jpg")` ❌
-- `![]({{ rel "static/folder-name/image-name.jpg" }})` ❌
-- `![]({{ rel "/folder-name/image-name.jpg" }})` ❌
+- `![]({{ absURL "static/folder-name/image-name.jpg" }})` ❌
+- `![]({{ absURL "/folder-name/image-name.jpg" }})` ❌
 
-This also applies to links. If you are to refer to a page or a file in TIA website, you have to wrap the URI (without preceding '/') in `{{ rel "..." }}`.
+This also applies to links. If you are to refer to a page or a file in TIA website, you have to wrap the URI (without preceding '/') in `{{ absURL "..." }}`.
 
-- `[This is a link.]({{ rel "privacy-policy" }})` ✔️
-- `[Back to homepage.]({{ rel "" }})` ✔️
+- `[This is a link.]({{ absURL "privacy-policy" }})` ✔️
+- `[Back to homepage.]({{ absURL "" }})` ✔️
 - `[Check out example.com](https://example.com)` ✔️
 
 Also, make sure that content authors are aware of this.
