@@ -6,6 +6,7 @@ through configuring the development environment, contribution guidelines, and th
 ## Table of Contents
 
 - [Getting Started](https://github.com/jaredliw/tia/wiki/Getting-Started)
+- [Manage Organisation Details](https://github.com/jaredliw/tia/wiki/Manage-Organisation-Details)
 
 ## Need help?
 
