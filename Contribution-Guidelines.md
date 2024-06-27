@@ -1,4 +1,4 @@
-This guide outlines the process for contributing to this repository and ensures a smooth collaboration.
+This guide outlines the process for contributing to this repository and ensures smooth collaboration.
 
 ## Before You Begin
 
@@ -15,11 +15,10 @@ This guide outlines the process for contributing to this repository and ensures 
 4. Commit your changes with clear and concise commit messages describing your modifications.
 5. Test the website locally. Make sure it works well on different screen sizes.
 6. Push your changes to GitHub.
-6. [Submit a pull request](https://github.com/jaredliw/tia/pulls) from your branch. Describe the changes you made and mention the issue number in the description. Your changes **require approval** from a collaborator before merging.
+7. [Submit a pull request](https://github.com/jaredliw/tia/pulls) from your branch. Describe the changes you made, and mention the issue number in the description. Your changes **require approval** from a collaborator before merging.
 
 ### To Collaborators
 
 If your edits only modify website content, you can directly commit them to the `master` branch.
 
-For any changes involving website code, please follow the workflow outlined above to ensure that it won't introduce more bugs to the current development.
-
+For any changes involving website code, please follow the workflow outlined above to prevent introducing more bugs to the current development.
