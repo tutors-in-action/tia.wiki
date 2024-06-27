@@ -116,7 +116,9 @@ npm run build
 which are equivalent to `hugo server` and `hugo`, respectively.
 
 To run the `spider.py` script, you will need to install [Python 3](https://www.python.org/downloads/) and 
-the required packages specified in `requirements.txt`. Run:
+the required packages specified in `requirements.txt`.
+
+A Google API Key is also required. See [this guide](https://developers.google.com/workspace/guides/create-credentials) from Google on how to create an access credential on Google Cloud. Once you have your API key, set it as an environment variable named `GOOGLE_API_KEY`. Finally, run:
 
 ```bash
 pip install -r requirements.txt
