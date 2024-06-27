@@ -82,4 +82,4 @@ Also, make sure that content authors are aware of this.
 >
 > *Source: [Hugo - Shortcodes](https://gohugo.io/content-management/shortcodes/)*
 
-If there is a demand for this, please open an issue on GitHub.
+If there is a demand for this, please [open an issue](https://github.com/jaredliw/tia/issues). Read also [Wiki - Contribution Guidelines](https://github.com/jaredliw/tia/wiki/Contribution-Guidelines).
