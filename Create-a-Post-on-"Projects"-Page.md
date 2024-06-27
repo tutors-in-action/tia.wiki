@@ -59,6 +59,7 @@ Then, refer to the image in the markdown file by writing:
 Incorrect examples:
 - `![]("https://tutors-in-action.org/folder-name/image-name.jpg")` ❌
 - `![]("folder-name/image-name.jpg")` ❌
+- `![]({{ rel "static/folder-name/image-name.jpg" }})` ❌
 - `![]({{ rel "/folder-name/image-name.jpg" }})` ❌
 
 This also applies to links. If you are to refer to a page or a file in TIA website, you have to wrap the URI (without preceding '/') in `{{ rel "..." }}`.
