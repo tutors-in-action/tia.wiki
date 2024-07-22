@@ -51,6 +51,12 @@ Currently, two plugins are configured in `postcss.config.js`:
 - `autoprefixer` adds vendor prefixes to ensure the CSS styles are compatible with a wide range of browsers.
 - `purgecss` helps keep CSS files lean and efficient by removing unused styles.
 
+## I use a valid Bootsrap class, but it has no effect.
+
+`minify` removes unused CSS classes to optimise file size. If a Bootstrap class isn't used on any page of the website, it gets removed during minification.
+
+If this happens to you, rerun your development server (e.g. `npm run serve`). The minifed file will be regenerated with the latest used classes, and everything should work fine then.
+
 ## Mounting
 
 If you would like to use an npm package, install it by running:
